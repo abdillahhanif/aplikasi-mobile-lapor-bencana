@@ -54,13 +54,13 @@ class OnboardingScreen extends StatelessWidget {
                 fit: BoxFit.contain,
               ),
 
-              const Spacer(), // 👈 TRICK 2: Menahan Icon Toa dari bawah agar seimbang di tengah
+              const Spacer(),
             ],
           ),
         ),
       ),
 
-      // AREA BAWAH: Kotak grid info didekatkan ke tombol (tapi diberi jeda)
+    
       bottomNavigationBar: SafeArea(
         top: false,    
         bottom: false, 
@@ -83,7 +83,7 @@ class OnboardingScreen extends StatelessWidget {
               
               const SizedBox(height: 14), 
 
-              // 5. DAFTAR FITUR (Grid 2x2)
+            
               GridView.count(
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
@@ -117,7 +117,7 @@ class OnboardingScreen extends StatelessWidget {
 
               const SizedBox(height: 25), 
 
-              // 6. TOMBOL UTAMA
+            
               SizedBox(
                 width: double.infinity,
                 height: 55,
@@ -154,7 +154,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
-  // Helper widget untuk item grid 2x2
+
   Widget _buildGridFeatureItem(BuildContext context, {required IconData icon, required String text}) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
