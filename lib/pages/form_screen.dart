@@ -354,7 +354,7 @@ class _LaporFormScreenState extends State<LaporFormScreen> {
 
                       if (!isOffline) {
                         try {
-                          String urlLaravel = "https://e-gov.web.id/api/kirim-laporan";
+                          String urlLaravel = "--------------------------------------------";
                           var request = http.MultipartRequest('POST', Uri.parse(urlLaravel));
 
                           request.fields['nama_pelapor'] = dataSQLite['nama_pelapor'];
