@@ -106,7 +106,7 @@ class _StatusLaporScreenState extends State<StatusLaporScreen> with TickerProvid
     try {
       final prefs = await SharedPreferences.getInstance();
       int? idLaporan = prefs.getInt('idLaporanPusat') ?? 1;
-      String url = "https://e-gov.web.id/api/status-laporan/$idLaporan";
+      String url = "https://---------/api/status-laporan/$idLaporan";
       final response = await http.get(Uri.parse(url)).timeout(const Duration(seconds: 10));
       if (response.statusCode == 200) {
         final data = json.decode(response.body);
@@ -152,7 +152,7 @@ class _StatusLaporScreenState extends State<StatusLaporScreen> with TickerProvid
       _sedangProsesSinkron = true;
       debugPrint("🔄 MEMULAI SINKRONISASI: Mengemas data multipart...");
 
-      String urlLaravel = "https://e-gov.web.id/api/kirim-laporan";
+      String urlLaravel = "--------------------------------------------";
       var request = http.MultipartRequest('POST', Uri.parse(urlLaravel));
 
       request.fields['nama_pelapor'] = namaPelapor;
